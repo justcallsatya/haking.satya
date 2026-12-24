@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Short Final: a 10-level landing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Short Final</h1>
+<div class="row" id="levels"></div>
+<canvas id="c" width="800" height="450" aria-label="Landing game"></canvas>
+<div class="row">
+<button data-k="ArrowUp">▲ Climb</button><button data-k="ArrowDown">▼ Descend</button>
+<button data-k="ArrowLeft">Slower</button><button data-k="ArrowRight">Faster</button>
+<button id="go">Start</button>
+</div>
+<p>Touch down gently on the runway, below the speed limit, with enough room to stop. Use the arrow keys or the buttons. Let go just above the ground to soften the landing.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
