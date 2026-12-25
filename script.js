@@ -129,7 +129,7 @@ const actions = {
   },
   stop() {
     clearInterval(auto); clearInterval(ambient); auto = 0; stopScan();
-    message('Simulation stopped');
+    message('HACKING STOPPED);
   },
   code() { queue = ''; newLine(); type(0); queue = pick(ADVANCED) + '\n'; type(queue.length); },
   scan,
