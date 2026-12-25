@@ -76,7 +76,7 @@ let scanTimer = 0;
 function scan() {
   if (scanTimer) return;
   const el = $('#scan');
-  el.innerHTML = ['Sim memory', 'Fake ports', pick(FILES), pick(FILES)]
+  el.innerHTML = ['Sim memory', 'HAKING ports', pick(FILES), pick(FILES)]
     .map(n => `<div><span>${n}</span> <b>0%</b><div class="bar"><i style="width:0"></i></div></div>`).join('');
   const rows = [...el.children], done = rows.map(() => 0);
   log('Simulated scan started');
@@ -129,7 +129,7 @@ const actions = {
   },
   stop() {
     clearInterval(auto); clearInterval(ambient); auto = 0; stopScan();
-    message('Simulation stopped');
+    message('HAKING stopped');
   },
   code() { queue = ''; newLine(); type(0); queue = pick(ADVANCED) + '\n'; type(queue.length); },
   scan,
