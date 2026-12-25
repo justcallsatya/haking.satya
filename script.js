@@ -19,7 +19,7 @@ const ADVANCED = [
 ];
 const COMMANDS = ['scan --target imaginary.sim', 'trace --route moonbase', 'compile neon_kernel', 'sync --satellite FAKE-9', 'unzip plot_device.pkg'];
 const FILES = ['star_map.dat', 'ai_core.bin', 'dragon.cfg', 'hologram.pak', 'coffee.sys'];
-const MESSAGES = ['INITIALIZING SYSTEM...', 'LOADING MODULES...', 'ACCESS GRANTED', 'SYSTEM SIMULATION COMPLETE'];
+const MESSAGES = ['INITIALIZING SYSTEM...', 'LOADING MODULES...', 'ACCESS GRANTED', 'SYSTEM HACKED];
 
 /* ---------- Typing engine ---------- */
 let queue = '', line, text = '', combo = 0, lastKey = 0, keys = 0, auto = 0, stage = 0;
@@ -76,10 +76,10 @@ let scanTimer = 0;
 function scan() {
   if (scanTimer) return;
   const el = $('#scan');
-  el.innerHTML = ['Sim memory', 'Fake ports', pick(FILES), pick(FILES)]
+  el.innerHTML = ['Sim memory', 'ports', pick(FILES), pick(FILES)]
     .map(n => `<div><span>${n}</span> <b>0%</b><div class="bar"><i style="width:0"></i></div></div>`).join('');
   const rows = [...el.children], done = rows.map(() => 0);
-  log('Simulated scan started');
+  log('SCANNING STARTED);
   scanTimer = setInterval(() => {
     rows.forEach((r, i) => {
       done[i] = Math.min(100, done[i] + rand(9));
